@@ -8,3 +8,5 @@ h2 { font-size: 1.2rem; margin: 2.2rem 0 .4rem; }
 p.lead { color: var(--muted); font-size: 1.1rem; margin-top: 0; }
 a { color: var(--accent); }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid color-mix(in srgb, var(--fg) 15%, transparent); color: var(--muted); font-size: .9rem; }
+.yt a { display:inline-flex; align-items:center; gap:.5rem; font-weight:600; text-decoration:none; }
+.yt-badge { display:inline-grid; place-items:center; width:2rem; height:1.4rem; border-radius:.35rem; background:#ff0000; color:#fff; font-size:.75rem; }
